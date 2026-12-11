@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and run current exercise",
+            "type": "process",
+            "command": "cmd.exe",
+            "args": ["/d", "/v:off", "/c", ".\\build-exercise.cmd"],
+            "options": {
+                "cwd": "${workspaceFolder}/.vscode",
+                "env": { "LEARNCPP_EXERCISE": "${fileDirname}" }
+            },
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": "$msCompile",
+            "presentation": { "reveal": "always", "focus": true, "panel": "dedicated" }
+        }
+    ]
+}

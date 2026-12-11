@@ -8,7 +8,11 @@ Open [the quiz page](quizzes/index.html) in your browser, pick a chapter, and ch
 
 These are original practice questions for this repo. The linked LearnCpp worksheets still point to the site’s own exercises. See [editing quizzes](quizzes/README.md) to change a question or add your own.
 
-## Compile your first program
+## Build and run in VS Code
+
+Open the repository as a folder. Open and save a source file in the exercise, then press **Ctrl+Shift+B**. VS Code compiles all the C++ source files beside that exercise’s `main.cpp` and runs the program in the integrated terminal after a successful build. Type any input there. The same shortcut works in new exercise folders.
+
+## Compile your first program by hand
 
 1. Follow [lesson 0.7](chapter-00/0.7/README.md) and write your first program in its `main.cpp`.
 2. From the Windows Start menu, open **x64 Native Tools Command Prompt for VS 2022**. This terminal sets up the installed Microsoft C++ compiler.
