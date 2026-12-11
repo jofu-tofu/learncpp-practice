@@ -1,15 +1,15 @@
 # LearnCpp practice
 
-Keep each problem in its own folder under its chapter and lesson. Each folder holds one program, so you can build and test it on its own.
+Open the [course index](COURSE.md) to find your current lesson. A **Practice** link opens its local worksheet. Type code in the question's folder, or write directly on the sheet when the question asks you to explain something or predict output.
 
-## Try the greeting
+## Compile your first program
 
-1. Open the [greeting exercise](chapter-00/0.4-introduction/greeting/README.md). Type your answer in the adjacent `main.cpp` and save it.
+1. Follow [lesson 0.7](chapter-00/0.7/README.md) and write your first program in its `main.cpp`.
 2. From the Windows Start menu, open **x64 Native Tools Command Prompt for VS 2022**. This terminal sets up the installed Microsoft C++ compiler.
 3. Enter the exercise folder and compile your program.
 
 ```bat
-cd /d "%USERPROFILE%\Github\learncpp-practice\chapter-00\0.4-introduction\greeting"
+cd /d "%USERPROFILE%\Github\learncpp-practice\chapter-00\0.7\program"
 cl /nologo /EHsc /W4 /std:c++20 main.cpp /Fe:practice.exe
 ```
 
@@ -19,10 +19,10 @@ cl /nologo /EHsc /W4 /std:c++20 main.cpp /Fe:practice.exe
 .\practice.exe
 ```
 
-Compare what appears with the expected output in the exercise. After each edit, save and compile again before running. For a program that asks for input, type a test value and press Enter. Run it again to try another value.
+Compare what appears with the expected output for that exercise. After each edit, save and compile again before running. For a program that asks for input, type a test value and press Enter. Run it again to try another value.
 
-## Start another problem
+For another exercise, change into its folder before compiling. When the question uses several source files, list each one in the same command, for example `cl /nologo /EHsc /W4 /std:c++20 main.cpp io.cpp /Fe:practice.exe`.
+
+## Add a problem of your own
 
 Copy the `template` folder into the chapter and lesson you are studying. Name the copy after the problem, for example `chapter-01/quiz/double-a-number`. Write the prompt and a few expected results in its `README.md`. Type your solution in its `main.cpp`.
-
-Change into the new problem folder and use the same compile and run commands. If you split a problem across two source files, list both when compiling, for example `cl /nologo /EHsc /W4 /std:c++20 main.cpp math.cpp /Fe:practice.exe`.
