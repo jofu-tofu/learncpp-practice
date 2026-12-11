@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C++ practice quizzes</title>
+<style>
+:root{color-scheme:light;--ink:#172f31;--green:#126252;--line:#cbd8d0;font:17px/1.55 "Segoe UI",sans-serif;color:var(--ink);background:#f6f6ef}
+*{box-sizing:border-box}
+body{margin:0}
+header{background:#133b38;color:white;padding:.8rem max(1.2rem,calc((100vw - 54rem)/2));font-weight:650;letter-spacing:.02em}
+main{max-width:56rem;margin:auto;padding:1.8rem 1rem 4rem}
+h1,h2{line-height:1.22;text-wrap:pretty}
+h1{font:clamp(1.8rem,4vw,2.8rem)/1.15 Georgia,serif;margin:.8rem 0 1.25rem}
+h2{font-size:1.35rem;margin:.3rem 0 1.1rem}
+label[for=chapter]{display:block;font-weight:650;font-size:.9rem}
+select,button{font:inherit;color:inherit}
+select{max-width:100%;padding:.45rem;border:1px solid var(--line);border-radius:.3rem;background:white}
+nav{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0 1.1rem}
+button{cursor:pointer;border:1px solid #99b2a6;border-radius:.32rem;background:white;padding:.42rem .85rem}
+nav button{min-width:2.6rem;padding:.4rem}
+nav button[aria-current=true],.primary{background:var(--green);color:white}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #bd6823;outline-offset:2px}
+article{background:white;border:1px solid var(--line);border-radius:.65rem;padding:clamp(1rem,4vw,2rem)}
+fieldset{padding:0;border:0;margin:0}
+.choice{display:flex;align-items:baseline;gap:.65rem;padding:.65rem .8rem;border:1px solid var(--line);border-radius:.35rem;margin:.5rem 0;cursor:pointer}
+.choice:has(input:checked){background:#eaf4ee;border-color:var(--green)}
+input{accent-color:var(--green);flex-shrink:0}
+pre{overflow:auto;background:#edf2ed;padding:1rem;border-radius:.3rem}
+code{font:.94em Consolas,monospace;background:#edf2ed;overflow-wrap:anywhere}
+pre code{white-space:pre}
+footer{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+#feedback:not(:empty){margin-top:1rem;padding:1rem;background:#edf4ef;border-left:4px solid var(--green)}
+#feedback p{margin:.35rem 0 0}
+#progress{margin:.4rem 0;font-size:.92rem}
+a{color:var(--green)}
+</style>
+<header>C++ practice quizzes</header>
+<main>
+<label for="chapter">Choose a chapter</label>
+<select id="chapter"></select>
+<h1 id="title"></h1>
+<p id="progress"></p>
+<nav id="numbers" aria-label="Questions"></nav>
+<article>
+<div id="position"></div>
+<h2 id="prompt" tabindex="-1"></h2>
+<pre id="snippet" hidden><code></code></pre>
+<fieldset aria-labelledby="prompt" id="choices"></fieldset>
+<footer><button class="primary" id="check">Check answer</button><button id="previous">Previous</button><button id="next">Next</button></footer>
+<div id="feedback" role="status" aria-live="polite"></div>
+</article>
+<p><a id="source">Open this quiz’s Markdown</a></p>
+</main>
+<script>
+"use strict";
+const chapters = /*QUIZ_DATA*/[];
+const el = id => document.getElementById(id);
+const select = el('chapter');
+const attempts = new Map();
+let chapter, index;
+function inline(target, value) {
+  target.replaceChildren();
+  value.split(String.fromCharCode(96)).forEach((part,i) => {
+    if(i % 2) { const code=document.createElement('code'); code.textContent=part; target.append(code); }
+    else target.append(document.createTextNode(part));
+  });
+}
+function attempt(i) {
+  const key = chapter.id + '/' + i;
+  if (!attempts.has(key)) attempts.set(key,{choice:null,checked:false});
+  return attempts.get(key);
+}
+function feedback() {
+  const state=attempt(index), q=chapter.questions[index], box=el('feedback');
+  box.replaceChildren();
+  if (!state.checked) return;
+  const heading=document.createElement('strong');
+  inline(heading, state.choice===q.answer ? 'Correct.' : 'Correct answer: '+q.choices[q.answer]);
+  const why=document.createElement('p');
+  inline(why,q.explanation);
+  box.append(heading,why);
+}
+function progress() {
+  let checked=0,correct=0;
+  chapter.questions.forEach((q,i) => {
+    const state=attempt(i);
+    if(state.checked){ checked++; if(state.choice===q.answer) correct++; }
+  });
+  el('progress').textContent=checked+' of '+chapter.questions.length+' checked · '+correct+' correct';
+}
+function show(i, focus=false) {
+  index=i;
+  const q=chapter.questions[i], state=attempt(i);
+  el('title').textContent=chapter.title;
+  el('position').textContent='Question '+(i+1)+' of '+chapter.questions.length;
+  inline(el('prompt'),q.prompt);
+  el('snippet').hidden=!q.code;
+  el('snippet').firstElementChild.textContent=q.code;
+  el('source').href='questions/'+encodeURIComponent(chapter.id)+'.md';
+  el('numbers').replaceChildren(...chapter.questions.map((_,j) => {
+    const button=document.createElement('button');
+    button.textContent=j+1;
+    button.setAttribute('aria-label','Question '+(j+1));
+    button.setAttribute('aria-current',String(i===j));
+    button.onclick=()=>show(j,true);
+    return button;
+  }));
+  el('choices').replaceChildren(...q.choices.map((answer,j) => {
+    const label=document.createElement('label'), input=document.createElement('input'), span=document.createElement('span');
+    label.className='choice'; input.type='radio'; input.name='answer'; input.checked=state.choice===j;
+    inline(span,answer); label.append(input,span);
+    input.onchange=()=>{state.choice=j;state.checked=false;el('check').disabled=false;feedback();progress();};
+    return label;
+  }));
+  el('check').disabled=state.choice===null;
+  el('previous').disabled=i===0; el('next').disabled=i===chapter.questions.length-1;
+  feedback(); progress();
+  if(focus) el('prompt').focus();
+}
+function openChapter() {
+  chapter=chapters.find(c=>'#'+c.id===location.hash)||chapters[0];
+  select.value=chapter.id;show(0);
+}
+select.replaceChildren(...chapters.map(c=>new Option(c.title,c.id)));
+select.onchange=()=>{location.hash=select.value;};
+window.addEventListener('hashchange',openChapter);
+el('check').onclick=()=>{attempt(index).checked=true;feedback();progress();};
+el('previous').onclick=()=>show(index-1,true);
+el('next').onclick=()=>show(index+1,true);
+openChapter();
+</script>
+</html>

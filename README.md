@@ -2,6 +2,12 @@
 
 Open the [course index](COURSE.md) to find your current lesson. A **Practice** link opens its local worksheet. Type code in the question's folder, or write directly on the sheet when the question asks you to explain something or predict output.
 
+## Chapter quizzes
+
+Open [the quiz page](quizzes/index.html) in your browser, pick a chapter, and check one answer at a time. In VS Code you can right-click the HTML file, choose **Reveal in File Explorer**, then double-click it. The quizzes work offline. Your answers stay available as you switch chapters until you reload or close the page.
+
+These are original practice questions for this repo. The linked LearnCpp worksheets still point to the site’s own exercises. See [editing quizzes](quizzes/README.md) to change a question or add your own.
+
 ## Compile your first program
 
 1. Follow [lesson 0.7](chapter-00/0.7/README.md) and write your first program in its `main.cpp`.

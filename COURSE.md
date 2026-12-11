@@ -6,6 +6,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 0
 
+[Take the chapter quiz](quizzes/index.html#00)
+
 - [0.1 — Introduction to these tutorials](https://www.learncpp.com/cpp-tutorial/introduction-to-these-tutorials/)
 - [0.2 — Introduction to programs and programming languages](https://www.learncpp.com/cpp-tutorial/introduction-to-programming-languages/)
 - [0.3 — Introduction to C/C++](https://www.learncpp.com/cpp-tutorial/introduction-to-cplusplus/)
@@ -22,6 +24,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 1
 
+[Take the chapter quiz](quizzes/index.html#01)
+
 - [1.1 — Statements and the structure of a program](https://www.learncpp.com/cpp-tutorial/statements-and-the-structure-of-a-program/) · [Practice](chapter-01/1.1/README.md)
 - [1.2 — Comments](https://www.learncpp.com/cpp-tutorial/comments/)
 - [1.3 — Introduction to objects and variables](https://www.learncpp.com/cpp-tutorial/introduction-to-objects-and-variables/) · [Practice](chapter-01/1.3/README.md)
@@ -36,6 +40,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [1.x — Chapter 1 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-1-summary-and-quiz/) · [Practice](chapter-01/1.x/README.md)
 
 ## Chapter 2
+
+[Take the chapter quiz](quizzes/index.html#02)
 
 - [2.1 — Introduction to functions](https://www.learncpp.com/cpp-tutorial/introduction-to-functions/) · [Practice](chapter-02/2.1/README.md)
 - [2.2 — Function return values (value-returning functions)](https://www.learncpp.com/cpp-tutorial/function-return-values-value-returning-functions/) · [Practice](chapter-02/2.2/README.md)
@@ -54,6 +60,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 3
 
+[Take the chapter quiz](quizzes/index.html#03)
+
 - [3.1 — Syntax and semantic errors](https://www.learncpp.com/cpp-tutorial/syntax-and-semantic-errors/)
 - [3.2 — The debugging process](https://www.learncpp.com/cpp-tutorial/the-debugging-process/)
 - [3.3 — A strategy for debugging](https://www.learncpp.com/cpp-tutorial/a-strategy-for-debugging/)
@@ -67,6 +75,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [3.x — Chapter 3 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-3-summary-and-quiz/) · [Practice](chapter-03/3.x/README.md)
 
 ## Chapter 4
+
+[Take the chapter quiz](quizzes/index.html#04)
 
 - [4.1 — Introduction to fundamental data types](https://www.learncpp.com/cpp-tutorial/introduction-to-fundamental-data-types/)
 - [4.2 — Void](https://www.learncpp.com/cpp-tutorial/void/)
@@ -84,6 +94,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 5
 
+[Take the chapter quiz](quizzes/index.html#05)
+
 - [5.1 — Constant variables (named constants)](https://www.learncpp.com/cpp-tutorial/constant-variables-named-constants/)
 - [5.2 — Literals](https://www.learncpp.com/cpp-tutorial/literals/)
 - [5.3 — Numeral systems (decimal, binary, hexadecimal, and octal)](https://www.learncpp.com/cpp-tutorial/numeral-systems-decimal-binary-hexadecimal-and-octal/) · [Practice](chapter-05/5.3/README.md)
@@ -97,6 +109,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 6
 
+[Take the chapter quiz](quizzes/index.html#06)
+
 - [6.1 — Operator precedence and associativity](https://www.learncpp.com/cpp-tutorial/operator-precedence-and-associativity/) · [Practice](chapter-06/6.1/README.md)
 - [6.2 — Arithmetic operators](https://www.learncpp.com/cpp-tutorial/arithmetic-operators/)
 - [6.3 — Remainder and Exponentiation](https://www.learncpp.com/cpp-tutorial/remainder-and-exponentiation/) · [Practice](chapter-06/6.3/README.md)
@@ -109,12 +123,16 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Section O
 
+[Take the chapter quiz](quizzes/index.html#O)
+
 - [O.1 — Bit flags and bit manipulation via std::bitset](https://www.learncpp.com/cpp-tutorial/bit-flags-and-bit-manipulation-via-stdbitset/)
 - [O.2 — Bitwise operators](https://www.learncpp.com/cpp-tutorial/bitwise-operators/) · [Practice](section-O/o.2/README.md)
 - [O.3 — Bit manipulation with bitwise operators and bit masks](https://www.learncpp.com/cpp-tutorial/bit-manipulation-with-bitwise-operators-and-bit-masks/) · [Practice](section-O/o.3/README.md)
 - [O.4 — Converting integers between binary and decimal representation](https://www.learncpp.com/cpp-tutorial/converting-integers-between-binary-and-decimal-representation/) · [Practice](section-O/o.4/README.md)
 
 ## Chapter 7
+
+[Take the chapter quiz](quizzes/index.html#07)
 
 - [7.1 — Compound statements (blocks)](https://www.learncpp.com/cpp-tutorial/compound-statements-blocks/)
 - [7.2 — User-defined namespaces and the scope resolution operator](https://www.learncpp.com/cpp-tutorial/user-defined-namespaces-and-the-scope-resolution-operator/)
@@ -133,6 +151,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [7.x — Chapter 7 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-7-summary-and-quiz/) · [Practice](chapter-07/7.x/README.md)
 
 ## Chapter 8
+
+[Take the chapter quiz](quizzes/index.html#08)
 
 - [8.1 — Control flow introduction](https://www.learncpp.com/cpp-tutorial/control-flow-introduction/)
 - [8.2 — If statements and blocks](https://www.learncpp.com/cpp-tutorial/if-statements-and-blocks/)
@@ -153,6 +173,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 9
 
+[Take the chapter quiz](quizzes/index.html#09)
+
 - [9.1 — Introduction to testing your code](https://www.learncpp.com/cpp-tutorial/introduction-to-testing-your-code/) · [Practice](chapter-09/9.1/README.md)
 - [9.2 — Code coverage](https://www.learncpp.com/cpp-tutorial/code-coverage/) · [Practice](chapter-09/9.2/README.md)
 - [9.3 — Common semantic errors in C++](https://www.learncpp.com/cpp-tutorial/common-semantic-errors-in-c/)
@@ -162,6 +184,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [9.x — Chapter 9 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-9-summary-and-quiz/) · [Practice](chapter-09/9.x/README.md)
 
 ## Chapter 10
+
+[Take the chapter quiz](quizzes/index.html#10)
 
 - [10.1 — Implicit type conversion](https://www.learncpp.com/cpp-tutorial/implicit-type-conversion/)
 - [10.2 — Floating-point and integral promotion](https://www.learncpp.com/cpp-tutorial/floating-point-and-integral-promotion/)
@@ -175,6 +199,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [10.x — Chapter 10 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-10-summary-and-quiz/) · [Practice](chapter-10/10.x/README.md)
 
 ## Chapter 11
+
+[Take the chapter quiz](quizzes/index.html#11)
 
 - [11.1 — Introduction to function overloading](https://www.learncpp.com/cpp-tutorial/introduction-to-function-overloading/)
 - [11.2 — Function overload differentiation](https://www.learncpp.com/cpp-tutorial/function-overload-differentiation/)
@@ -190,6 +216,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Section F
 
+[Take the chapter quiz](quizzes/index.html#F)
+
 - [F.1 — Constexpr functions](https://www.learncpp.com/cpp-tutorial/constexpr-functions/)
 - [F.2 — Constexpr functions (part 2)](https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-2/)
 - [F.3 — Constexpr functions (part 3) and consteval](https://www.learncpp.com/cpp-tutorial/constexpr-functions-part-3-and-consteval/)
@@ -197,6 +225,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [F.X — Chapter F summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-f-summary-and-quiz/) · [Practice](section-F/f.x/README.md)
 
 ## Chapter 12
+
+[Take the chapter quiz](quizzes/index.html#12)
 
 - [12.1 — Introduction to compound data types](https://www.learncpp.com/cpp-tutorial/introduction-to-compound-data-types/)
 - [12.2 — Value categories (lvalues and rvalues)](https://www.learncpp.com/cpp-tutorial/value-categories-lvalues-and-rvalues/)
@@ -217,6 +247,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 13
 
+[Take the chapter quiz](quizzes/index.html#13)
+
 - [13.1 — Introduction to program-defined (user-defined) types](https://www.learncpp.com/cpp-tutorial/introduction-to-program-defined-user-defined-types/)
 - [13.2 — Unscoped enumerations](https://www.learncpp.com/cpp-tutorial/unscoped-enumerations/) · [Practice](chapter-13/13.2/README.md)
 - [13.3 — Unscoped enumerator integral conversions](https://www.learncpp.com/cpp-tutorial/unscoped-enumerator-integral-conversions/) · [Practice](chapter-13/13.3/README.md)
@@ -236,6 +268,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [13.y — Using a language reference](https://www.learncpp.com/cpp-tutorial/using-a-language-reference/) · [Practice](chapter-13/13.y/README.md)
 
 ## Chapter 14
+
+[Take the chapter quiz](quizzes/index.html#14)
 
 - [14.1 — Introduction to object-oriented programming](https://www.learncpp.com/cpp-tutorial/introduction-to-object-oriented-programming/) · [Practice](chapter-14/14.1/README.md)
 - [14.2 — Introduction to classes](https://www.learncpp.com/cpp-tutorial/introduction-to-classes/) · [Practice](chapter-14/14.2/README.md)
@@ -258,6 +292,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 15
 
+[Take the chapter quiz](quizzes/index.html#15)
+
 - [15.1 — The hidden “this” pointer and member function chaining](https://www.learncpp.com/cpp-tutorial/the-hidden-this-pointer-and-member-function-chaining/)
 - [15.2 — Classes and header files](https://www.learncpp.com/cpp-tutorial/classes-and-header-files/) · [Practice](chapter-15/15.2/README.md)
 - [15.3 — Nested types (member types)](https://www.learncpp.com/cpp-tutorial/nested-types-member-types/)
@@ -271,6 +307,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [15.x — Chapter 15 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-15-summary-and-quiz/) · [Practice](chapter-15/15.x/README.md)
 
 ## Chapter 16
+
+[Take the chapter quiz](quizzes/index.html#16)
 
 - [16.1 — Introduction to containers and arrays](https://www.learncpp.com/cpp-tutorial/introduction-to-containers-and-arrays/)
 - [16.2 — Introduction to std::vector and list constructors](https://www.learncpp.com/cpp-tutorial/introduction-to-stdvector-and-list-constructors/) · [Practice](chapter-16/16.2/README.md)
@@ -287,6 +325,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [16.x — Chapter 16 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-16-summary-and-quiz/) · [Practice](chapter-16/16.x/README.md)
 
 ## Chapter 17
+
+[Take the chapter quiz](quizzes/index.html#17)
 
 - [17.1 — Introduction to std::array](https://www.learncpp.com/cpp-tutorial/introduction-to-stdarray/) · [Practice](chapter-17/17.1/README.md)
 - [17.2 — std::array length and indexing](https://www.learncpp.com/cpp-tutorial/stdarray-length-and-indexing/) · [Practice](chapter-17/17.2/README.md)
@@ -305,12 +345,16 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 18
 
+[Take the chapter quiz](quizzes/index.html#18)
+
 - [18.1 — Sorting an array using selection sort](https://www.learncpp.com/cpp-tutorial/sorting-an-array-using-selection-sort/) · [Practice](chapter-18/18.1/README.md)
 - [18.2 — Introduction to iterators](https://www.learncpp.com/cpp-tutorial/introduction-to-iterators/)
 - [18.3 — Introduction to standard library algorithms](https://www.learncpp.com/cpp-tutorial/introduction-to-standard-library-algorithms/)
 - [18.4 — Timing your code](https://www.learncpp.com/cpp-tutorial/timing-your-code/)
 
 ## Chapter 19
+
+[Take the chapter quiz](quizzes/index.html#19)
 
 - [19.1 — Dynamic memory allocation with new and delete](https://www.learncpp.com/cpp-tutorial/dynamic-memory-allocation-with-new-and-delete/)
 - [19.2 — Dynamically allocating arrays](https://www.learncpp.com/cpp-tutorial/dynamically-allocating-arrays/) · [Practice](chapter-19/19.2/README.md)
@@ -319,6 +363,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [19.5 — Void pointers](https://www.learncpp.com/cpp-tutorial/void-pointers/) · [Practice](chapter-19/19.5/README.md)
 
 ## Chapter 20
+
+[Take the chapter quiz](quizzes/index.html#20)
 
 - [20.1 — Function Pointers](https://www.learncpp.com/cpp-tutorial/function-pointers/) · [Practice](chapter-20/20.1/README.md)
 - [20.2 — The stack and the heap](https://www.learncpp.com/cpp-tutorial/the-stack-and-the-heap/)
@@ -330,6 +376,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [20.x — Chapter 20 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-20-summary-and-quiz/) · [Practice](chapter-20/20.x/README.md)
 
 ## Chapter 21
+
+[Take the chapter quiz](quizzes/index.html#21)
 
 - [21.1 — Introduction to operator overloading](https://www.learncpp.com/cpp-tutorial/introduction-to-operator-overloading/)
 - [21.2 — Overloading the arithmetic operators using friend functions](https://www.learncpp.com/cpp-tutorial/overloading-the-arithmetic-operators-using-friend-functions/) · [Practice](chapter-21/21.2/README.md)
@@ -350,6 +398,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 22
 
+[Take the chapter quiz](quizzes/index.html#22)
+
 - [22.1 — Introduction to smart pointers and move semantics](https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/)
 - [22.2 — R-value references](https://www.learncpp.com/cpp-tutorial/rvalue-references/) · [Practice](chapter-22/22.2/README.md)
 - [22.3 — Move constructors and move assignment](https://www.learncpp.com/cpp-tutorial/move-constructors-and-move-assignment/)
@@ -361,6 +411,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 23
 
+[Take the chapter quiz](quizzes/index.html#23)
+
 - [23.1 — Object relationships](https://www.learncpp.com/cpp-tutorial/object-relationships/)
 - [23.2 — Composition](https://www.learncpp.com/cpp-tutorial/composition/)
 - [23.3 — Aggregation](https://www.learncpp.com/cpp-tutorial/aggregation/) · [Practice](chapter-23/23.3/README.md)
@@ -371,6 +423,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [23.x — Chapter 23 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-23-summary-and-quiz/) · [Practice](chapter-23/23.x/README.md)
 
 ## Chapter 24
+
+[Take the chapter quiz](quizzes/index.html#24)
 
 - [24.1 — Introduction to inheritance](https://www.learncpp.com/cpp-tutorial/introduction-to-inheritance/)
 - [24.2 — Basic inheritance in C++](https://www.learncpp.com/cpp-tutorial/basic-inheritance-in-c/)
@@ -384,6 +438,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [24.x — Chapter 24 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-24-summary-and-quiz/) · [Practice](chapter-24/24.x/README.md)
 
 ## Chapter 25
+
+[Take the chapter quiz](quizzes/index.html#25)
 
 - [25.1 — Pointers and references to the base class of derived objects](https://www.learncpp.com/cpp-tutorial/pointers-and-references-to-the-base-class-of-derived-objects/) · [Practice](chapter-25/25.1/README.md)
 - [25.2 — Virtual functions and polymorphism](https://www.learncpp.com/cpp-tutorial/virtual-functions/) · [Practice](chapter-25/25.2/README.md)
@@ -400,6 +456,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 26
 
+[Take the chapter quiz](quizzes/index.html#26)
+
 - [26.1 — Template classes](https://www.learncpp.com/cpp-tutorial/template-classes/)
 - [26.2 — Template non-type parameters](https://www.learncpp.com/cpp-tutorial/template-non-type-parameters/)
 - [26.3 — Function template specialization](https://www.learncpp.com/cpp-tutorial/function-template-specialization/)
@@ -409,6 +467,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [26.x — Chapter 26 summary and quiz](https://www.learncpp.com/cpp-tutorial/chapter-26-summary-and-quiz/) · [Practice](chapter-26/26.x/README.md)
 
 ## Chapter 27
+
+[Take the chapter quiz](quizzes/index.html#27)
 
 - [27.1 — The need for exceptions](https://www.learncpp.com/cpp-tutorial/the-need-for-exceptions/)
 - [27.2 — Basic exception handling](https://www.learncpp.com/cpp-tutorial/basic-exception-handling/)
@@ -424,6 +484,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Chapter 28
 
+[Take the chapter quiz](quizzes/index.html#28)
+
 - [28.1 — Input and output (I/O) streams](https://www.learncpp.com/cpp-tutorial/input-and-output-io-streams/)
 - [28.2 — Input with istream](https://www.learncpp.com/cpp-tutorial/input-with-istream/)
 - [28.3 — Output with ostream and ios](https://www.learncpp.com/cpp-tutorial/output-with-ostream-and-ios/)
@@ -434,12 +496,16 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Section A
 
+[Take the chapter quiz](quizzes/index.html#A)
+
 - [A.1 — Static and dynamic libraries](https://www.learncpp.com/cpp-tutorial/a1-static-and-dynamic-libraries/)
 - [A.2 — Using libraries with Visual Studio](https://www.learncpp.com/cpp-tutorial/a2-using-libraries-with-visual-studio-2005-express/)
 - [A.3 — Using libraries with Code::Blocks](https://www.learncpp.com/cpp-tutorial/a3-using-libraries-with-codeblocks/)
 - [A.4 — C++ FAQ](https://www.learncpp.com/cpp-tutorial/cpp-faq/)
 
 ## Section B
+
+[Take the chapter quiz](quizzes/index.html#B)
 
 - [B.1 — Introduction to C++11](https://www.learncpp.com/cpp-tutorial/introduction-to-c11/)
 - [B.2 — Introduction to C++14](https://www.learncpp.com/cpp-tutorial/introduction-to-c14/)
@@ -449,9 +515,13 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 
 ## Section C
 
+[Take the chapter quiz](quizzes/index.html#C)
+
 - [C.1 — The end?](https://www.learncpp.com/cpp-tutorial/appendix-c-the-end/)
 
 ## Legacy chapter 21
+
+[Take the chapter quiz](quizzes/index.html#legacy-21)
 
 - [21.1 — The Standard Library](https://www.learncpp.com/cpp-tutorial/the-standard-library/)
 - [21.2 — STL containers overview](https://www.learncpp.com/cpp-tutorial/stl-containers-overview/)
@@ -459,6 +529,8 @@ Lesson 0.4 introduces the development process. Start coding with the guided prog
 - [21.4 — STL algorithms overview](https://www.learncpp.com/cpp-tutorial/stl-algorithms-overview/)
 
 ## Legacy chapter 22
+
+[Take the chapter quiz](quizzes/index.html#legacy-22)
 
 - [22.1 — std::string and std::wstring](https://www.learncpp.com/cpp-tutorial/stdstring-and-stdwstring/)
 - [22.2 — std::string construction and destruction](https://www.learncpp.com/cpp-tutorial/stdstring-construction-and-destruction/)
